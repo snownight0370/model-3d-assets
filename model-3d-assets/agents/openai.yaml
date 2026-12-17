@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用三维建模"
+  short_description: "从参考图和白模到材质交付，检查空间、道具与可动机甲的常见问题"
+  default_prompt: "请用 $model-3d-assets 按我的参考和用途制作可编辑三维模型，并用对照图验证关键部位。"
